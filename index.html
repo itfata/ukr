@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UKC Store | Корисні товари для дому та комфорту</title>
+  <meta name="description" content="Стильний міні-магазин із товарами для комфорту. Замовлення за кілька секунд з оплатою при отриманні.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <a class="topbar-link" href="#catalog">Каталог</a>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="eyebrow">Магазин товарів для щоденного комфорту</p>
+          <h1 id="heroTitle">Товар, який хочеться замовити з першого погляду</h1>
+          <p id="heroLead" class="hero-lead">
+            Адаптивна вітрина з акцентом на продаж, вигоди та швидке оформлення замовлення.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#order">Замовити зараз</a>
+            <a class="button button-secondary" href="#catalog">Подивитися товар</a>
+          </div>
+          <ul class="trust-list">
+            <li>Оплата при отриманні</li>
+            <li>Швидка форма заявки</li>
+            <li>Зручно для дому та авто</li>
+          </ul>
+        </section>
+
+        <section class="hero-card">
+          <div class="hero-badge">Знижка дня</div>
+          <div class="hero-product-image-wrap">
+            <img id="heroImage" class="hero-product-image" src="" alt="">
+          </div>
+          <div class="price-stack">
+            <span id="heroPrice" class="price-current">899 грн</span>
+            <span id="heroOldPrice" class="price-old">1100 грн</span>
+          </div>
+          <p id="heroMini" class="hero-mini">
+            Продуманий оффер, акцент на вигоді та сильна мобільна подача.
+          </p>
+          <div id="heroHighlights" class="chip-group"></div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+      <section id="catalog" class="catalog-section">
+        <div class="section-heading">
+          <p class="section-kicker">Каталог</p>
+          <h2>Масажер для щоденного розслаблення</h2>
+          <p>
+            Практичний помічник для шиї, плечей, спини та попереку з прогрівом, роликовим масажем і зручним керуванням.
+          </p>
+        </div>
+        <div id="catalogGrid" class="catalog-grid"></div>
+      </section>
+
+      <section class="product-layout">
+        <div class="gallery-card">
+          <div class="gallery-main-wrap">
+            <img id="mainImage" class="gallery-main" src="" alt="">
+            <div class="gallery-glow"></div>
+          </div>
+          <div id="thumbRow" class="thumb-row"></div>
+        </div>
+
+        <div class="product-panel">
+          <p id="productTag" class="product-tag">Хіт продажів</p>
+          <h2 id="productName" class="product-name"></h2>
+          <p id="productSubtitle" class="product-subtitle"></p>
+
+          <div class="offer-card">
+            <div>
+              <span class="offer-label">Спеціальна ціна</span>
+              <div class="offer-prices">
+                <span id="productPrice" class="price-current">899 грн</span>
+                <span id="productOldPrice" class="price-old">1100 грн</span>
+              </div>
+            </div>
+            <div class="offer-delivery">
+              <strong>Оплата</strong>
+              <span>при отриманні</span>
+            </div>
+          </div>
+
+          <div id="benefits" class="benefits-list"></div>
+
+          <div class="cta-box">
+            <a class="button button-primary wide" href="#order">Оформити замовлення</a>
+            <p class="cta-note">Швидка заявка без зайвих кроків</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-grid">
+        <article class="info-card">
+          <p class="section-kicker">Чому обирають</p>
+          <h3>Ключові переваги</h3>
+          <ul id="featureList" class="feature-list"></ul>
+        </article>
+        <article class="info-card">
+          <p class="section-kicker">Характеристики</p>
+          <h3>Що важливо знати</h3>
+          <div id="specList" class="spec-list"></div>
+        </article>
+      </section>
+
+      <section class="story-banner">
+        <div class="story-image-wrap">
+          <img id="storyImage" class="story-image" src="" alt="">
+        </div>
+        <div class="story-content">
+          <p class="section-kicker">Комфорт щодня</p>
+          <h2 id="storyTitle">Сайт заточений під швидке рішення купити</h2>
+          <p id="storyText">
+            Сильний перший екран, компактний каталог, переваги, фото і форма замовлення на одній сторінці.
+          </p>
+        </div>
+      </section>
+
+      <section id="order" class="order-section">
+        <div class="order-copy">
+          <p class="section-kicker">Замовлення</p>
+          <h2>Залиште дані для відправки</h2>
+          <p>
+            Менеджер отримає заявку і зв'яжеться для підтвердження. Оплата здійснюється при отриманні.
+          </p>
+          <div class="order-points">
+            <span>Ім'я</span>
+            <span>Прізвище</span>
+            <span>Телефон</span>
+          </div>
+        </div>
+
+        <form id="orderForm" class="order-form">
+          <input type="hidden" id="productSlug" name="productSlug">
+          <label>
+            Ім'я
+            <input id="firstName" name="firstName" type="text" placeholder="Ваше ім'я" required>
+          </label>
+          <label>
+            Прізвище
+            <input id="lastName" name="lastName" type="text" placeholder="Ваше прізвище" required>
+          </label>
+          <label>
+            Номер телефону
+            <input id="phone" name="phone" type="tel" placeholder="+380 XX XXX XX XX" required>
+          </label>
+          <button class="button button-primary wide" type="submit">Відправити замовлення</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
