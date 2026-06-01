@@ -171,13 +171,25 @@ async function submitOrder(event) {
     productName: product.name,
     firstName: document.getElementById("firstName").value.trim(),
     lastName: document.getElementById("lastName").value.trim(),
-    phone: document.getElementById("phone").value.trim()
+    phone: document.getElementById("phone").value.trim(),
+    settlement: document.getElementById("settlement").value.trim(),
+    region: document.getElementById("region").value.trim(),
+    novaPoshtaAddress: document.getElementById("novaPoshtaAddress").value.trim(),
+    branchNumber: document.getElementById("branchNumber").value.trim()
   };
 
   elements.formMessage.textContent = "";
   elements.formMessage.className = "form-message";
 
-  if (!payload.firstName || !payload.lastName || !payload.phone) {
+  if (
+    !payload.firstName ||
+    !payload.lastName ||
+    !payload.phone ||
+    !payload.settlement ||
+    !payload.region ||
+    !payload.novaPoshtaAddress ||
+    !payload.branchNumber
+  ) {
     elements.formMessage.textContent = "Заповніть, будь ласка, всі поля.";
     elements.formMessage.classList.add("error");
     return;
