@@ -155,6 +155,7 @@ src="https://www.facebook.com/tr?id=1323159599920990&ev=PageView&noscript=1"
             <span>Ім'я</span>
             <span>Прізвище</span>
             <span>Телефон</span>
+            <span>Нова пошта</span>
           </div>
         </div>
 
@@ -171,6 +172,22 @@ src="https://www.facebook.com/tr?id=1323159599920990&ev=PageView&noscript=1"
           <label>
             Номер телефону
             <input id="phone" name="phone" type="tel" placeholder="+380 XX XXX XX XX" required>
+          </label>
+          <label>
+            Місто / село
+            <input id="settlement" name="settlement" type="text" placeholder="Наприклад, Полтава" required>
+          </label>
+          <label>
+            Область
+            <input id="region" name="region" type="text" placeholder="Наприклад, Полтавська" required>
+          </label>
+          <label>
+            Адреса Нової пошти
+            <input id="novaPoshtaAddress" name="novaPoshtaAddress" type="text" placeholder="Адреса або опис точки отримання" required>
+          </label>
+          <label>
+            Номер відділення
+            <input id="branchNumber" name="branchNumber" type="text" placeholder="Наприклад, 7" required>
           </label>
           <button class="button button-primary wide" type="submit">Відправити замовлення</button>
           <p id="formMessage" class="form-message" aria-live="polite"></p>
